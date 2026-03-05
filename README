@@ -1,0 +1,82 @@
+PARTE TEORICA
+1. ¿Que es HTML y cuál es su función en la web?
+- Html es un lenguaje de marcado utilizado para crear la estructura de las páginas web. Permite organizar el contenido como títulos, párrafos, imágenes y enlaces para que el navegador los muestre correctamente.
+
+2. ¿Qué es una etiqueta HTML y menciona las etiquetas más comunes?
+- Una etiqueta en HTML es un elemento que se usa para definir la estructura y contenido de una página web.
+*<html> contenedor principal del documento
+*<head> información de la página
+*<title> titulo de la página
+*<body> contenido visible
+*<h1>  a <h6> encabezados
+*<p> parrafos
+*<a> enlaces
+*<img> imagenes
+*<div> contenedor de elementos
+
+3. ¿Qué es un atributo de una etiqueta HTML y menciona los más comunes?
+Un atributo proporciona información adicional sobre una etiqueta HTML y se coloca dentro de la etiqueta de apertura
+*href define la URL de un enlace
+*scr ruta de una imagen
+*alt texto alternativo de una imagen
+*class clase CSS
+*id identificador unico
+
+4. ¿Qué es CSS y cómo se utiliza para el diseño web?
+CSS es un lenguaje que se utiliza para dar estilo a las paginas. Permite modificar colores, fuentes, tamaños, margenes, y distribución de los elementos
+
+5. ¿Qué es una propiedad en CSS y menciona las propiedades más comunes?
+Una propiedad CSS define que estilo se aplicara a un elemento
+*color
+*background-color
+*font-size
+*margin
+*padding
+*text-alingn
+*border
+
+6. ¿Qué es un selector en CSS y cuáles tipos existen?
+Un selector indica a que elemento HTML se aplicara el estilo
+*Selector de etiqueta p
+*Selector de clase .clase
+*Selector de id 
+*Selector universal *
+
+7. ¿Qué es JavaScript y cómo añade interactividad a las páginas web?
+JavaScript es un lenguaje de programación que permite agregar interactividad a las paginas web
+Permite realizar acciones como:
+*Mostrar mensajes
+*Validar formularios
+*Manipular elementos HTML
+*Responder a eventos como clics
+
+8. ¿Cuáles son los tipos de datos primitivos en JavaScript?
+*String
+*Number
+*Boolean
+*Null
+*Undefined
+*Symbol
+*BigInit
+
+9. ¿Cómo funcionan las estructuras de control de flujo como if, else, switch y bucles en JavaScript?
+Permiten controlar la ejecución del programa dependiendo de condiciones
+
+10. ¿Por qué es importante usar nombres significativos para variables y métodos?
+Porque hace que el codigo sea mas facil de entender, mantener y trabajar en equipo
+
+11. ¿Qué es una variable de entorno y por qué son importantes?
+Son variables externas al codigo que almacenan configuraciones o información sensible como claves API o credenciales
+
+12. ¿Qué son las herramientas de desarrollo de Chrome y cómo se accede a ellas?
+Son herramientas integradas en el navegador que permiten inspeccionar, depurar y analizar paginas web
+Se accede con F12 
+
+13. ¿Qué se puede hacer en el panel "Elements"?
+Permite ver la estructura HTML, modificar elementos en tiempo real y analizar estilos CSS aplicados
+
+14. ¿Cómo se utiliza el panel "Console" y para qué es útil?
+Permite ejecutar codigo JavaScript y ver errores o mensajes
+
+15. ¿Qué información se puede obtener del panel "Network" y por qué es importante?
+Permite ver solicitudes al servidor, tiempo de carga, archivos descargados y errores de red
